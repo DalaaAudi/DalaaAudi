@@ -16,9 +16,9 @@
 
 ## About
 
-I am a Software Engineering / Information Technology Engineering graduate (Homs University, 2026), learning and practicing in **Applied AI and Machine Learning**, alongside **Data Science**.
+I am a Software Engineering graduate (Homs University, 2026), learning and practicing **Applied AI and Machine Learning** alongside **Data Science**.
 
-My work so far includes data analysis, statistical checks, and training tabular models with libraries like Scikit-Learn and XGBoost, as well as serving a model through a simple Flask REST API and running basic tests.
+My work so far includes data analysis, statistical checks, and training tabular models with Scikit-Learn and XGBoost, as well as serving a model through a Flask REST API and running basic tests.
 
 ---
 
